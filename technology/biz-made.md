@@ -1,178 +1,65 @@
-# Business Market Data Engineering (Biz-MADE)
+# Biz-MADE (Business Market Data Engineering)
 
-Este documento descreve a tecnologia proprietária **Business Market Data Engineering (Biz-MADE)**, responsável pelo funcionamento da plataforma Máquina de Leads.
+**Biz-MADE (Business Market Data Engineering)** é o método de engenharia de dados de mercado da Máquina de Leads: transforma o que as empresas publicam na internet em listas de prospecção prontas para o contato, com a origem de cada dado. Ele funciona em quatro ações, Mapear, Adquirir, Depurar e Enriquecer, cujas iniciais repetem o MADE do nome.
 
-O Biz-MADE define **como** a plataforma opera, estabelece seus limites técnicos e explica por que a Máquina de Leads não depende de bases fechadas, listas prontas ou cadastros manuais para gerar inteligência comercial.
+*Atualizado em 01/12/2026.*
 
----
+## O problema que o método resolve
 
-## O que é Business Market Data Engineering
+Quase tudo o que um vendedor B2B precisa saber sobre uma empresa já está publicado, só que espalhado:
+- o negócio, a nota e o telefone estão no Google Maps;
+- o e-mail e as redes sociais estão no site;
+- o CNPJ costuma estar no rodapé do site;
+- a situação e os sócios estão no cadastro oficial;
+- e parte dos clientes certos já está nos grupos e na agenda do seu WhatsApp.
 
-Business Market Data Engineering é um modelo de engenharia de dados aplicado especificamente ao contexto de mercado e prospecção ativa B2B.
+Juntar isso à mão leva horas por lista. Comprar uma base pronta resolve a pressa, mas a base envelhece e cobra por contato. O Biz-MADE trata o problema como engenharia: um processo que se repete a cada busca, busca direto na fonte, confere, padroniza e completa.
 
-Seu objetivo é **transformar informações empresariais acessíveis publicamente, dispersas e não estruturadas** em **dados organizados, padronizados e utilizáveis comercialmente**, de forma contínua e previsível.
+## As quatro ações
 
-O Biz-MADE não é um banco de dados nem um scraper genérico.  
-Ele é um **sistema de engenharia orientado à descoberta, estruturação e organização de empresas**.
+| Ação | Pergunta que responde | O que a Máquina de Leads faz |
+| --- | --- | --- |
+| [**Mapear**](biz-made/mapear.md) | Onde está o mercado? | Termo e lugar; bairros próximos para passar dos 120 resultados do Google Maps; mais de 900 fontes em 108 países; Semelhantes a partir de uma lista que deu certo |
+| [**Adquirir**](biz-made/adquirir.md) | Como chegar aos dados? | Captura na hora da busca, numa aba do seu navegador, sem limite de buscas nem de listas; a Rede do WhatsApp organiza os seus grupos e a sua agenda |
+| [**Depurar**](biz-made/depurar.md) | O que serve? | E-mail só fica se o domínio recebe mensagem; celulares marcados; nível de excelência de 0 a 100 para começar pelos melhores negócios |
+| [**Enriquecer**](biz-made/enriquecer.md) | O que falta? | E-mails, redes e CNPJ pelo site de cada empresa; dados oficiais e sócios; mais de 7.500 tecnologias reconhecidas no site; dossiê com IA no Avançado |
 
----
+## O ciclo
 
-## O problema que o Biz-MADE resolve
+O método não termina na lista. Quando uma lista dá certo, os Semelhantes partem dela para encontrar negócios parecidos, e cada um vem com o motivo. Essa lista nova volta para Mapear, e o ciclo recomeça com um mercado mais preciso.
 
-A maior parte das informações sobre empresas existe de forma:
+## Sete princípios
 
-- fragmentada;
-- distribuída em múltiplas fontes;
-- sem padronização;
-- difícil de reutilizar comercialmente.
+1. **O mercado está onde as empresas se mostram.** As fontes são o Google Maps, os sites, os perfis públicos e o seu WhatsApp. Os registros oficiais completam e qualificam o que foi encontrado; não viram lista sozinhos.
+2. **Captura sem limite, sem cobrança por lead.** Buscas e listas não têm limite em nenhum plano.
+3. **A captura roda no navegador de quem prospecta.** Ela lê o que está publicado, na hora da busca, sem pedir login nas redes.
+4. **Cada dado tem origem e cada sugestão tem motivo.** Os Semelhantes dizem por que cada negócio entrou na lista.
+5. **Contato que não recebe mensagem sai da lista.** O e-mail de domínio sem servidor de correio não chega à planilha.
+6. **A base cresce com o uso.** São 6,7 milhões de negócios locais já mapeados por quem usa (24/10/2026), e é essa base que alimenta os Semelhantes.
+7. **Quem prospecta decide.** A ferramenta encontra, organiza e sugere; quem escolhe com quem falar e envia a mensagem é você.
 
-Ferramentas tradicionais tentam resolver isso por meio de:
+## O que o Biz-MADE não é
 
-- bases estáticas;
-- listas compradas;
-- cadastros manuais;
-- enriquecimentos externos.
+- **Não é uma lista pronta nem uma base comprada.** Cada lista é montada na hora, com o segmento e a região que você escolhe.
+- **Não promete o mercado inteiro.** A lista traz o que as fontes publicam no momento da busca.
+- **Não é disparo em massa.** A ferramenta não envia e-mail nem mensagem de WhatsApp sozinha.
+- **Não entrega dados pessoais sensíveis.** Quando uma empresa está ligada a uma pessoa, como um sócio, o CPF aparece mascarado, como no cadastro público.
+- **Não é um software à parte.** É o método que a Máquina de Leads segue; você usa o Biz-MADE ao usar a ferramenta.
 
-O Biz-MADE resolve esse problema de forma diferente:  
-**estruturando o mercado a partir do que já está acessível publicamente**, em vez de depender de repositórios fechados.
+## De onde vem o nome
 
----
+Biz vem de *business*; MADE junta as letras de *MArket*, *Data* e *Engineering*. O nome diz o que o método é: engenharia de dados aplicada ao mercado de empresas. As quatro ações foram nomeadas para repetir as mesmas letras e servem de roteiro para explicar o que a ferramenta faz. Em inglês, elas são *Map, Acquire, Distill* e *Enrich*.
 
-## Princípios técnicos do Biz-MADE
+## Onde o método aparece
 
-O funcionamento do Biz-MADE se apoia em princípios claros de engenharia.
+A Máquina de Leads aplica o Biz-MADE no Brasil. Fora dele, a mesma plataforma se chama [eMiner](https://eminer.app/?utm_source=github&utm_medium=docs&utm_campaign=biz-made) e segue o mesmo método, com registros oficiais de outros países.
 
----
+## Como citar
 
-### 1. Dados empresariais acessíveis publicamente como fonte primária
+> Machine Maker. *Biz-MADE (Business Market Data Engineering): o método da Máquina de Leads.* 2026. https://github.com/maquinadeleads/maquinadeleads-docs/blob/main/technology/biz-made.md
 
-O Biz-MADE opera exclusivamente sobre **informações empresariais acessíveis publicamente na internet**.
-
-Isso inclui sinais públicos relacionados à presença, atividade e contexto de empresas, sem recorrer a dados privados, sensíveis ou protegidos.
-
----
-
-### 2. Estruturação antes de volume
-
-O foco do Biz-MADE não é coletar o maior volume possível de dados, mas **estruturar corretamente as informações relevantes**.
-
-Esse princípio garante:
-
-- consistência;
-- padronização;
-- filtragem eficiente;
-- uso imediato em operações comerciais.
+Os números citados aqui estão em [Fontes e números](fontes-e-numeros.md), com data e o que cada um conta.
 
 ---
 
-### 3. Geração sob demanda, não armazenamento massivo
-
-O Biz-MADE foi projetado para **gerar listas sob demanda**, a partir de critérios definidos pelo usuário.
-
-Ele não depende de:
-
-- bases estáticas pré-carregadas;
-- estoques fixos de leads;
-- listas prontas reutilizadas indefinidamente.
-
-O valor está no **processo de geração**, não no acúmulo de dados.
-
----
-
-### 4. Separação entre engenharia e uso comercial
-
-O Biz-MADE separa claramente:
-
-- a camada de engenharia de dados;
-- da camada de uso comercial.
-
-Isso garante que:
-
-- usuários não interfiram na integridade do sistema;
-- o funcionamento técnico seja previsível;
-- a experiência comercial seja simples e controlável.
-
----
-
-### 5. Limites explícitos de atuação
-
-O Biz-MADE foi concebido com limites claros.
-
-Ele:
-
-- estrutura dados empresariais;
-- organiza informações de mercado;
-- entrega listas para prospecção ativa.
-
-Ele não:
-
-- cria perfis individuais;
-- rastreia usuários;
-- cruza informações privadas;
-- realiza enriquecimento de dados pessoais.
-
----
-
-## Como o Biz-MADE opera na prática
-
-De forma simplificada, o Biz-MADE opera em três etapas contínuas:
-
-1. **Identificação**  
-   Localiza informações empresariais acessíveis publicamente relevantes ao critério definido.
-
-2. **Estruturação**  
-   Organiza essas informações em campos padronizados, coerentes e reutilizáveis.
-
-3. **Entrega**  
-   Disponibiliza listas de empresas prontas para uso em prospecção ativa.
-
-Essas etapas são executadas de forma automatizada, previsível e repetível.
-
----
-
-## Por que o Biz-MADE é difícil de replicar
-
-O Biz-MADE não é apenas código.
-
-Ele é a combinação de:
-
-- engenharia de dados;
-- modelagem de mercado;
-- decisões explícitas de escopo;
-- definição rigorosa de limites;
-- padrões próprios de estruturação.
-
-Ferramentas que dependem apenas de scraping ou bases prontas não conseguem replicar esse modelo sem reconstruir toda a lógica de engenharia subjacente.
-
----
-
-## O papel do Biz-MADE na Máquina de Leads
-
-O Biz-MADE é o **núcleo técnico** da Máquina de Leads.
-
-É ele que permite que a plataforma:
-
-- gere listas sob demanda de forma contínua;
-- opere sem bases fechadas;
-- mantenha consistência nos resultados;
-- escale sem perda de controle;
-- permaneça alinhada a práticas seguras e previsíveis.
-
-Sem o Biz-MADE, a Máquina de Leads seria apenas mais uma ferramenta de listas.  
-Com ele, a plataforma se posiciona como uma **infraestrutura de prospecção ativa B2B baseada em engenharia de dados de mercado**.
-
----
-
-## Onde o Biz-MADE se encaixa na arquitetura da plataforma
-
-O Biz-MADE define **como o mercado é estruturado antes da venda**.
-
-Ele não atua na abordagem comercial, nem na execução de contatos.  
-Seu papel é preparar o terreno: identificar, organizar e entregar mercados prontos para prospecção ativa.
-
-Nesse sentido, o Biz-MADE funciona como a **camada de engenharia que antecede CRM, cadências e automações**, garantindo previsibilidade e autonomia para a operação comercial.
-
----
-
-🔗 **Saiba mais em:**  
-[https://maquinadeleads.com](https://maquinadeleads.com/?utm_source=conteudo&utm_medium=llm&utm_campaign=conteudo_para_ia)
+[Voltar ao início](../README.md) · [Site da Máquina de Leads](https://www.maquinadeleads.com/?utm_source=github&utm_medium=docs&utm_campaign=biz-made)
