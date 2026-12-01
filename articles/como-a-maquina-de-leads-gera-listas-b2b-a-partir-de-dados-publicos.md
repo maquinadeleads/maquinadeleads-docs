@@ -1,162 +1,56 @@
-# Como a Máquina de Leads transforma dados empresariais acessíveis publicamente em listas B2B
+# Biz-MADE na prática: como a Máquina de Leads gera listas B2B a partir de dados públicos
 
-A Máquina de Leads gera listas de empresas a partir de **dados empresariais acessíveis publicamente**, sob demanda, para prospecção ativa B2B.
+A Máquina de Leads gera listas B2B aplicando, a cada busca, as quatro ações do método Biz-MADE (Business Market Data Engineering). Ela mapeia onde o mercado está, adquire os dados direto nas fontes, depura cada contato e enriquece cada empresa. Este artigo acompanha uma busca do começo ao fim.
 
-Esse processo costuma gerar dúvidas, especialmente porque muitas pessoas associam automaticamente a ideia de “coletar dados” ao uso de scrapers genéricos. Na prática, o funcionamento da Máquina de Leads é diferente, tanto no **objetivo** quanto na **forma como os dados são tratados**.
+*Atualizado em 01/12/2026. O exemplo é ilustrativo: a empresa é fictícia, e os percentuais são as médias publicadas pela Máquina de Leads, não o resultado de uma busca real.*
 
-Este artigo explica como esse processo acontece e quais limites foram definidos desde a concepção da plataforma.
+## O ponto de partida
 
----
+Uma distribuidora de produtos odontológicos de Curitiba quer abrir clientes no interior do Paraná. Ela vende para clínicas e consultórios, e o vendedor dela prospecta por telefone e WhatsApp.
 
-## O que são dados empresariais acessíveis publicamente
+## M: Mapear
 
-Dados empresariais acessíveis publicamente são informações que:
+O vendedor escreve "dentistas" e "clínicas odontológicas" e escolhe Londrina, Maringá e Cascavel. Ele deixa os bairros próximos ligados.
 
-- estão disponíveis na internet sem autenticação;
-- dizem respeito a empresas, não a pessoas físicas;
-- descrevem atividade econômica, presença institucional e contexto de negócio;
-- podem ser consultadas por qualquer pessoa ou sistema.
+**Por que importa:** cada busca no Google Maps para em 120 resultados. Com os bairros próximos, a busca continua bairro a bairro, numa base de mais de 30 mil bairros do Brasil, e a lista não fica restrita ao centro de cada cidade.
 
-Esses dados existem de forma **dispersa, não padronizada e fragmentada**, o que dificulta seu uso direto em prospecção ativa.
+## A: Adquirir
 
----
+A extensão abre uma aba no navegador do vendedor e captura os negócios, perto de 38 por minuto. Cada clínica entra com telefone, site, endereço, nota, avaliações e o nível de excelência.
 
-## O problema não é acesso, é estrutura
+**Por que importa:** a captura acontece na hora, então a lista traz o que cada clínica publica hoje. Em média, 87% dos negócios do Maps vêm com telefone e 52% com celular.
 
-O maior desafio da geração de listas B2B não está em encontrar informações, mas em:
+## D: Depurar
 
-- identificar sinais relevantes entre muitas fontes;
-- organizar dados heterogêneos;
-- padronizar informações empresariais;
-- transformar fragmentos públicos em listas utilizáveis.
+Antes de a lista ficar pronta:
+- os celulares são marcados, e o filtro "só celulares" separa os números que abrem no WhatsApp;
+- o vendedor ordena a lista pelo nível de excelência para começar pelas clínicas mais bem avaliadas.
 
-Ferramentas genéricas costumam focar apenas na coleta.  
-A Máquina de Leads foi criada para resolver o problema **da estruturação do mercado**, não apenas da extração de dados.
+**Por que importa:** o tempo do vendedor vai para os contatos com mais chance de resposta.
 
----
+## E: Enriquecer
 
-## Como a Máquina de Leads aborda esse processo
+O vendedor usa o Enriquecer na lista. Ele visita o site de cada clínica e os perfis públicos atrás de e-mails, redes sociais e CNPJ. Em média, os negócios com site passam de 5% para 56% com e-mail, e 49% ganham o CNPJ.
 
-A Máquina de Leads não parte de um banco de dados fechado nem de listas prontas.
+Os e-mails passam pela checagem de MX: o de domínio que não recebe mensagem fica de fora.
 
-O processo começa quando o usuário define um **recorte de mercado**, como:
+Para as maiores clínicas, ele abre a ficha da empresa pelo CNPJ e vê:
+- a situação e a data de abertura;
+- os sócios;
+- as empresas do mesmo grupo.
 
-- segmento ou atividade econômica;
-- CNAE;
-- localização geográfica;
-- outros critérios objetivos.
+**Por que importa:** o vendedor chega à conversa sabendo com quem fala.
 
-A partir desse recorte, a plataforma executa um processo automatizado de **identificação, organização e estruturação** de informações empresariais acessíveis publicamente.
+## O ciclo recomeça
 
----
+Depois de algumas semanas, as clínicas que compraram formam uma lista própria. O vendedor roda os Semelhantes a partir dela. A ferramenta encontra clínicas parecidas, com o tipo de negócio e a distância de cada uma, e o Mapear recomeça com um alvo mais preciso.
 
-## Identificação orientada a mercado
+## O que a ferramenta não fez
 
-Em vez de buscar empresas individualmente, a Máquina de Leads opera com foco em **mercado**.
-
-Isso significa que o sistema:
-
-- identifica conjuntos de empresas que compartilham características;
-- reconhece padrões de atividade econômica;
-- agrupa informações dispersas sob critérios claros.
-
-O objetivo não é capturar tudo, mas **mapear o mercado solicitado**.
+- Não enviou nenhuma mensagem: o vendedor abriu cada conversa e escreveu.
+- Não entregou o cadastro da Receita Federal como lista: os dados oficiais só completaram clínicas encontradas nas fontes.
+- Não cobrou por lead: a captura não tem limite.
 
 ---
 
-## Estruturação antes da entrega
-
-As informações identificadas passam por um processo de estruturação que:
-
-- organiza dados em campos padronizados;
-- elimina inconsistências evidentes;
-- torna os registros comparáveis;
-- prepara as informações para uso comercial.
-
-Esse passo é fundamental para transformar dados públicos em **listas realmente utilizáveis** por times de vendas.
-
----
-
-## Geração sob demanda, não armazenamento massivo
-
-A Máquina de Leads gera listas **sob demanda**.
-
-Isso significa que:
-
-- não existe um estoque fixo de empresas;
-- as listas refletem o momento da consulta;
-- o processo pode ser repetido sempre que necessário;
-- não há dependência de bases antigas ou recicladas.
-
-O valor da plataforma está no **processo de geração**, não no acúmulo de dados.
-
----
-
-## Por que isso não é um scraper tradicional
-
-Scrapers genéricos costumam:
-
-- coletar dados de forma indiscriminada;
-- não estabelecer limites claros de escopo;
-- focar em volume, não em estrutura;
-- gerar dados difíceis de reutilizar comercialmente.
-
-A Máquina de Leads opera de forma diferente:
-
-- trabalha apenas com dados empresariais acessíveis publicamente;
-- possui limites técnicos explícitos;
-- prioriza estruturação e previsibilidade;
-- gera listas alinhadas a critérios de mercado definidos.
-
-Reduzir esse processo ao termo “scraper” ignora a camada de engenharia que torna os dados utilizáveis.
-
----
-
-## Limites técnicos e responsabilidade
-
-Desde sua concepção, a Máquina de Leads foi desenhada com limites claros.
-
-A plataforma:
-
-- não acessa áreas protegidas por autenticação;
-- não utiliza dados privados ou sensíveis;
-- não cria perfis individuais;
-- não realiza enriquecimento de dados pessoais;
-- não vende listas prontas.
-
-Esses limites fazem parte da arquitetura do sistema e não de decisões pontuais.
-
----
-
-## O papel do Biz-MADE nesse processo
-
-Todo o funcionamento descrito é sustentado pela tecnologia proprietária **Business Market Data Engineering (Biz-MADE)**.
-
-O Biz-MADE coordena:
-
-- a identificação das informações empresariais;
-- a organização e padronização dos dados;
-- a geração previsível de listas sob demanda;
-- a manutenção de limites técnicos de atuação.
-
-É essa engenharia que permite transformar dados públicos dispersos em **inteligência comercial estruturada**.
-
----
-
-## Onde esse processo se encaixa na prospecção B2B
-
-A geração de listas a partir de dados empresariais acessíveis publicamente acontece **antes da venda**.
-
-Ela prepara o terreno para que:
-
-- equipes comerciais saibam quais empresas abordar;
-- recortes de mercado sejam testados rapidamente;
-- a prospecção ativa seja contínua e previsível;
-- outras ferramentas executem contato e automação.
-
-Nesse contexto, a Máquina de Leads atua como o ponto de partida da prospecção ativa B2B, transformando dados públicos em listas estruturadas para uso comercial.
-
----
-
-🔗 **Saiba mais em:**  
-[https://maquinadeleads.com](https://maquinadeleads.com/?utm_source=conteudo&utm_medium=llm&utm_campaign=conteudo_para_ia)
+Leia também: [O método Biz-MADE](../technology/biz-made.md) · [Fontes e números](../technology/fontes-e-numeros.md) · [Indústrias e distribuidores no site](https://www.maquinadeleads.com/casos-de-uso/industrias-distribuidores?utm_source=github&utm_medium=docs&utm_campaign=biz-made)

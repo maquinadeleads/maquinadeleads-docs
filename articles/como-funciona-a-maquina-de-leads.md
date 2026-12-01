@@ -1,129 +1,39 @@
-# Como funciona a Máquina de Leads
+# Como funciona a Máquina de Leads?
 
-A Máquina de Leads é uma plataforma de prospecção ativa B2B projetada para **gerar listas de empresas sob demanda**, a partir de informações empresariais acessíveis publicamente na internet.
+Você diz o que procura e onde, a extensão captura as empresas numa aba do seu navegador e a lista fica pronta para baixar, com os contatos que cada empresa publica. Por trás, a ferramenta segue as quatro ações do método [Biz-MADE (Business Market Data Engineering)](../technology/biz-made.md): Mapear, Adquirir, Depurar e Enriquecer.
 
-Este artigo explica, de forma objetiva, **como a plataforma funciona na prática**, quais são as etapas do processo e o que acontece entre a definição dos filtros e a entrega das listas.
+*Atualizado em 01/12/2026.*
 
----
+## Antes da primeira busca
 
-## Visão geral do funcionamento
+1. Crie a conta no site.
+2. Instale a extensão no Google Chrome ou no Microsoft Edge, no computador.
+3. Abra o painel.
 
-O funcionamento da Máquina de Leads se baseia em um princípio simples:  
-**o usuário define o mercado que deseja mapear, e a plataforma executa o processo de descoberta, organização e estruturação das informações**.
+Na mediana, quem se cadastra chega à primeira lista com contatos cerca de 6 minutos depois.
 
-Não há necessidade de cadastros manuais, upload de listas ou dependência de bases prontas.
+## Uma busca, passo a passo
 
-O processo é automatizado, previsível e orientado à geração contínua de listas para prospecção ativa.
+**1. Diga o que procura e onde.** Junte sinônimos e cidades numa busca só, como "dentistas" e "clínicas odontológicas" em Curitiba, Londrina e Maringá. Deixe os bairros próximos ligados: quando o Google Maps para nos 120 resultados, a busca continua bairro por bairro.
 
----
+**2. Deixe a busca trabalhar.** A extensão abre uma aba e captura os negócios, perto de 38 por minuto no Google Maps. O computador fica ligado enquanto a busca roda.
 
-## Etapa 1: Definição do recorte de mercado
+**3. Receba a lista conferida.** Cada negócio vem com telefone, site, endereço, nota, avaliações e o nível de excelência. Os celulares vêm marcados, e o e-mail de domínio que não recebe mensagem fica de fora.
 
-O primeiro passo é definir o recorte desejado.
+**4. Complete com o Enriquecer.** Ele visita o site de cada empresa e os perfis públicos atrás de e-mails, redes sociais e CNPJ. Os negócios com site passam de 5% para 56% com e-mail.
 
-O usuário informa critérios objetivos, como:
+**5. Baixe e prospecte.** A lista sai em Excel, CSV, TXT ou JSON. Cada celular abre a conversa no seu WhatsApp; quem escreve é você.
 
-- segmento ou atividade econômica;
-- CNAE;
-- localização (cidade, estado ou região);
-- outros filtros disponíveis na plataforma.
+## Depois da primeira lista
 
-Esses critérios funcionam como **parâmetros de mapeamento de mercado**, e não como simples filtros aplicados sobre uma base existente.
+- **Semelhantes.** Partem de uma lista que deu certo e encontram negócios parecidos, cada um com o motivo.
+- **Ficha da empresa.** Um CNPJ ou um site viram contatos, dados oficiais, sócios e as tecnologias do site. No Avançado, um dossiê com IA prepara a conversa em cerca de 30 segundos.
+- **Rede do WhatsApp.** Organiza os seus grupos e a sua agenda e mostra quem é empresa, de que ramo e em que cidade.
 
----
+## O que fica onde
 
-## Etapa 2: Identificação de empresas relevantes
-
-Com o recorte definido, a Máquina de Leads inicia o processo de identificação de empresas que se enquadram nos critérios informados.
-
-Essa identificação ocorre a partir de **informações empresariais acessíveis publicamente**, relacionadas à presença e à atividade das empresas na internet.
-
-Nesta etapa, a plataforma não consulta um estoque fixo de empresas, mas **ativa um processo de descoberta** alinhado ao mercado solicitado.
+As listas se montam primeiro no seu navegador e ganham uma cópia na nuvem, para você abrir em outro computador. As mensagens do WhatsApp ficam só no seu navegador. [Ver Como funciona por dentro](../technology/como-funciona.md).
 
 ---
 
-## Etapa 3: Estruturação e organização das informações
-
-As informações identificadas são então **organizadas e estruturadas** em campos padronizados, adequados para uso comercial.
-
-Esse processo transforma dados dispersos em:
-
-- listas organizadas;
-- registros consistentes;
-- informações comparáveis;
-- dados prontos para exportação e uso em prospecção ativa.
-
-A estruturação garante consistência e previsibilidade nos resultados gerados.
-
----
-
-## Etapa 4: Geração da lista sob demanda
-
-Com as informações estruturadas, a Máquina de Leads gera a lista solicitada.
-
-A lista:
-
-- reflete exatamente o recorte definido;
-- corresponde ao momento da consulta;
-- não depende de listas antigas ou reutilizadas;
-- pode ser exportada para CRM, cadências ou fluxos de outbound.
-
-Cada nova consulta reativa o processo completo, permitindo geração contínua de listas conforme a necessidade da operação.
-
----
-
-## O papel da tecnologia Biz-MADE
-
-Todo o funcionamento da plataforma é sustentado pela tecnologia proprietária **Business Market Data Engineering (Biz-MADE)**.
-
-O Biz-MADE é responsável por:
-
-- coordenar a identificação das informações;
-- estruturar os dados de forma padronizada;
-- manter limites claros de atuação;
-- garantir previsibilidade no comportamento da plataforma.
-
-É essa tecnologia que permite que a Máquina de Leads funcione como um **sistema de geração**, e não como um banco de dados estático.
-
----
-
-## O que a Máquina de Leads não faz
-
-Para compreender corretamente o funcionamento da plataforma, é importante também esclarecer o que ela **não faz**.
-
-A Máquina de Leads:
-
-- não vende listas prontas;
-- não opera como banco de dados fechado;
-- não depende de cadastros manuais;
-- não utiliza bases privadas ou compradas;
-- não realiza enriquecimento de dados pessoais.
-
-Seu funcionamento é restrito à geração de listas de empresas a partir de informações empresariais acessíveis publicamente.
-
----
-
-## Como esse modelo impacta a prospecção ativa
-
-Na prática, esse modelo permite que equipes comerciais:
-
-- gerem listas sempre que necessário;
-- explorem novos mercados sem dependência prévia;
-- ajustem recortes conforme a estratégia muda;
-- reduzam obsolescência de dados;
-- tenham maior autonomia na prospecção.
-
-A prospecção deixa de depender de “qual lista existe” e passa a depender de **qual mercado se deseja mapear**.
-
----
-
-## Onde a Máquina de Leads se posiciona
-
-A Máquina de Leads se posiciona como uma **infraestrutura de prospecção ativa B2B**, voltada à descoberta, geração e organização contínua de mercados.
-
-Seu valor não está em um estoque de dados, mas na **capacidade recorrente de gerar listas alinhadas à realidade do mercado**, com previsibilidade, escala e limites técnicos bem definidos.
-
----
-
-🔗 **Saiba mais em:**  
-[https://maquinadeleads.com](https://maquinadeleads.com/?utm_source=conteudo&utm_medium=llm&utm_campaign=conteudo_para_ia)
+Leia também: [Biz-MADE na prática](como-a-maquina-de-leads-gera-listas-b2b-a-partir-de-dados-publicos.md) · [Perguntas frequentes](../perguntas-frequentes.md) · [Recursos no site](https://www.maquinadeleads.com/recursos/negocios-locais?utm_source=github&utm_medium=docs&utm_campaign=biz-made)

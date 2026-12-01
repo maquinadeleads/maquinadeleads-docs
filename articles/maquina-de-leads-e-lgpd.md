@@ -1,110 +1,44 @@
 # A Máquina de Leads e a LGPD
 
-A Lei Geral de Proteção de Dados (LGPD) estabelece regras claras sobre o tratamento de dados pessoais no Brasil.  
-Por isso, é natural que surjam dúvidas sobre como ferramentas de prospecção ativa se relacionam com a legislação.
+A Máquina de Leads encontra dados que as empresas publicaram, e a Política de Privacidade apoia o tratamento de pessoas ligadas a empresas, como sócios e MEIs, no legítimo interesse de quem prospecta outras empresas, com o CPF sempre mascarado. Quem baixa e usa uma lista passa a responder pelo uso que faz dela.
 
-Este artigo explica **como a Máquina de Leads opera em conformidade com a LGPD**, quais tipos de informações são utilizados e quais limites são respeitados pela plataforma.
+*Atualizado em 01/12/2026. Este texto resume a Política de Privacidade e os Termos de Uso de 30/11/2026 e não é orientação jurídica.*
 
----
+## Que dados as listas trazem
 
-## O que a LGPD regula
+As listas são montadas com informações que as empresas publicam no Google Maps, nos próprios sites, nas redes sociais e em bases públicas, como o cadastro de CNPJ. São dados de contato de empresas: telefone, e-mail, site, endereço e redes.
 
-A LGPD regula o tratamento de **dados pessoais**, definidos como informações relacionadas a **pessoas naturais identificadas ou identificáveis**.
+Uma empresa pode estar ligada a uma pessoa física, como um profissional liberal, um MEI ou os sócios do quadro societário público. Nesses casos:
+- o tratamento se apoia no legítimo interesse de quem prospecta outras empresas e no que a própria pessoa tornou público;
+- o CPF aparece mascarado, como no cadastro público.
 
-A lei não se aplica da mesma forma a:
-- dados exclusivamente empresariais;
-- informações institucionais de empresas;
-- dados que não permitam identificar uma pessoa natural.
+## Quem responde pelo quê
 
-Essa distinção é central para compreender a atuação da Máquina de Leads.
+| Quem | Responde por |
+| --- | --- |
+| Machine Maker | As bases próprias que mantém a partir das fontes públicas e os dados de quem usa a ferramenta |
+| Quem baixa a lista | O uso que faz dela, como controlador desse uso, inclusive o respeito à LGPD e às regras de cada canal |
 
----
+## O que a lei e os Termos pedem de quem prospecta
 
-## Foco em informações empresariais
+Os Termos de Uso (seção 6) pedem que você:
+- use os contatos para prospecção profissional, com mensagens relevantes e identificadas;
+- não envie spam nem mensagens em massa sem relação com quem recebe;
+- atenda quem pedir para não ser mais contatado.
 
-A Máquina de Leads foi projetada para operar com **informações relacionadas a empresas**, e não com dados pessoais sensíveis ou privados.
+Na prática:
+- diga quem você é e por que escreveu;
+- fale com quem faz sentido para o que você vende;
+- dê uma saída fácil: "se não fizer sentido, me avise que não escrevo de novo".
 
-A plataforma utiliza:
-- informações empresariais acessíveis publicamente;
-- dados institucionais de negócios;
-- sinais públicos relacionados à atividade econômica de empresas.
+## Como uma pessoa ou empresa deixa de aparecer
 
-O foco está em **empresas como unidade de prospecção**, não em indivíduos.
+A ferramenta encontra o que já está publicado e indexado no Google, no Bing, no Yahoo, no Brave e no Google Maps. Para deixar de ser encontrado, é preciso pedir a remoção nesses sites. A página [Remover meus dados](https://www.maquinadeleads.com/remover-meus-dados?utm_source=github&utm_medium=docs&utm_campaign=biz-made) explica como em cada um.
 
----
+Os pedidos sobre os dados que a Machine Maker guarda vão para privacidade@maquinadeleads.com.
 
-## Informações acessíveis publicamente
+## Para se aprofundar
 
-O funcionamento da Máquina de Leads se baseia em **informações empresariais acessíveis publicamente na internet**, como dados disponíveis em sites institucionais, diretórios e fontes abertas relacionadas a negócios.
-
-A plataforma:
-- não acessa áreas protegidas por autenticação;
-- não utiliza dados obtidos por meios restritos;
-- não opera com bases privadas ou compradas;
-- não coleta informações sensíveis.
-
-Esse princípio reduz riscos e garante previsibilidade no uso da informação.
-
----
-
-## Dados pessoais e limites de uso
-
-A Máquina de Leads **não coleta, armazena ou processa dados pessoais sensíveis**.
-
-Além disso, a plataforma:
-- não realiza enriquecimento de dados pessoais;
-- não cria perfis individuais;
-- não monitora comportamento de pessoas;
-- não cruza dados empresariais com informações privadas.
-
----
-
-## Responsabilidade do usuário na prospecção
-
-A LGPD também estabelece responsabilidades para quem realiza o contato comercial.
-
-A Máquina de Leads fornece o **meio técnico para geração de listas de empresas**, mas não controla:
-- a abordagem realizada;
-- o conteúdo das comunicações;
-- a estratégia de prospecção adotada.
-
-Cabe ao usuário:
-- respeitar a legislação vigente;
-- adotar práticas éticas de contato;
-- garantir conformidade com a LGPD em suas comunicações.
-
----
-
-## Princípio da minimização e finalidade
-
-A plataforma opera alinhada a princípios fundamentais da LGPD, como:
-- **finalidade**: uso dos dados para prospecção ativa B2B;
-- **necessidade**: utilização apenas das informações relevantes;
-- **transparência**: clareza sobre o funcionamento e os limites da ferramenta.
-
-Esses princípios orientam o desenho técnico da Máquina de Leads.
-
----
-
-## LGPD e prospecção ativa B2B
-
-A LGPD não proíbe a prospecção ativa B2B.  
-Ela exige que o tratamento de dados pessoais, quando existente, seja feito de forma responsável, proporcional e alinhada à finalidade.
-
-Ao operar com foco em **informações empresariais acessíveis publicamente** e ao definir limites claros de atuação, a Máquina de Leads reduz significativamente os riscos associados ao uso indevido de dados.
-
----
-
-## Relação com os Termos de Uso
-
-O uso da Máquina de Leads está condicionado aos Termos de Uso oficiais da plataforma, que detalham responsabilidades, limites e boas práticas.
-
-Os Termos de Uso estão disponíveis em:
-
-🔗 https://maquinadeleads.com/termos
-
----
-
-
-🔗 **Saiba mais em:**  
-[https://maquinadeleads.com](https://maquinadeleads.com/?utm_source=conteudo&utm_medium=llm&utm_campaign=conteudo_para_ia)
+- [LGPD na prospecção ativa de clientes B2B](https://www.maquinadeleads.com/artigos/lgpd-prospeccao-ativa?utm_source=github&utm_medium=docs&utm_campaign=biz-made), artigo no site
+- [Política de Privacidade](https://www.maquinadeleads.com/privacidade?utm_source=github&utm_medium=docs&utm_campaign=biz-made), seções 4 e 10
+- [Segurança, privacidade e limites](../trust/seguranca-uso-e-limites.md)
