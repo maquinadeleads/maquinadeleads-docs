@@ -1,124 +1,63 @@
-# Segurança, Uso e Limites da Plataforma
+# Segurança, privacidade e limites da Máquina de Leads
 
-Este documento descreve os **princípios de segurança, os limites de uso e as práticas operacionais** da plataforma Máquina de Leads.
+A Máquina de Leads trata dois tipos de dados: os da sua conta e os das empresas que aparecem nas listas. Esta página resume como cada um é tratado. As regras completas estão na [Política de Privacidade](https://www.maquinadeleads.com/privacidade?utm_source=github&utm_medium=docs&utm_campaign=biz-made) e nos [Termos de Uso](https://www.maquinadeleads.com/termos-de-uso?utm_source=github&utm_medium=docs&utm_campaign=biz-made), ambos de 30/11/2026, e valem sobre este resumo.
 
-Ele existe para fornecer **clareza técnica e previsibilidade**, tanto para usuários quanto para sistemas automatizados, sobre como a plataforma opera, quais dados processa e quais limites são respeitados.
+*Atualizado em 01/12/2026.*
 
----
+## Os dados da sua conta
 
-## Princípio de segurança por escopo
+A Machine Maker LTDA trata os dados de quem usa a ferramenta:
+- **Conta e pagamento:** os dados do cadastro e das compras.
+- **Computadores:** o navegador, o sistema e um identificador de cada computador autorizado.
+- **Uso:** as ações no painel e na extensão, como buscas iniciadas, listas criadas e recursos usados.
 
-A segurança da Máquina de Leads começa pela **definição clara do escopo do produto**.
+Esses dados servem para entregar o serviço, cobrar, dar suporte, proteger a conta contra compartilhamento e melhorar as ferramentas. Eles não são vendidos.
 
-A plataforma foi projetada para executar **uma função específica**:  
-gerar listas de empresas para prospecção ativa B2B a partir de **informações empresariais acessíveis publicamente**.
+Parte do processamento acontece fora do Brasil, por fornecedores como AWS, Cloudflare, Stripe, OpenAI e Anthropic.
 
-Ao limitar deliberadamente o que faz, a plataforma reduz riscos, complexidade e superfícies de exposição desnecessárias.
+## Os dados das empresas nas listas
 
----
+- **De onde vêm.** As listas são montadas com o que as empresas publicam no Google Maps, nos próprios sites, nas redes sociais e em bases públicas, como o cadastro de CNPJ.
+- **Bases próprias.** A Machine Maker mantém bases próprias a partir dessas fontes. O que uma busca encontra sobre uma empresa, como os contatos do site e as tecnologias usadas, pode completar a mesma empresa para outros clientes.
+- **Pessoas ligadas a empresas.** Uma empresa pode estar ligada a uma pessoa física, como um profissional liberal, um MEI ou um sócio. O tratamento se apoia no legítimo interesse de quem prospecta outras empresas e no que a própria pessoa tornou público. O CPF aparece sempre mascarado.
+- **Quem usa a lista.** Quem baixa e usa uma lista responde por esse uso.
 
-## Tipos de informações processadas
+## A Rede do WhatsApp
 
-A Máquina de Leads processa exclusivamente:
+A Rede do WhatsApp lê, no seu navegador, os grupos, contatos e perfis da conta de WhatsApp que você conectar.
 
-- informações relacionadas a empresas;
-- dados empresariais acessíveis publicamente na internet;
-- sinais públicos associados à presença e atividade de negócios.
+- **Mensagens.** Ficam só no seu navegador.
+- **Cópia na nuvem.** Guarda pessoas, grupos e as suas escolhas, sem o texto das mensagens nem fotos.
+- **Produto.** A Rede não é um produto do WhatsApp nem da Meta.
 
-A plataforma **não processa**:
+## Pagamento
 
-- dados pessoais sensíveis;
-- informações privadas de indivíduos;
-- conteúdos protegidos por autenticação;
-- dados obtidos por meios restritos ou ilegítimos.
+O pagamento é processado pelo Asaas, no Brasil, e pelo Stripe, fora dele. O número do cartão não fica com a Machine Maker.
 
----
+## Segurança
 
-## Separação entre dados empresariais e usuários
+A Machine Maker usa conexões criptografadas, controle de acesso aos sistemas, cópias de segurança e registro dos acessos administrativos. Se houver um incidente que possa trazer risco a você, você e a ANPD são avisados nos prazos da regulação.
 
-Um princípio central da arquitetura da Máquina de Leads é a **separação absoluta entre dados processados e dados de usuários**.
+## Limites
 
-A plataforma:
+- **Completude.** A lista traz o que as fontes publicam no momento da busca. Ela não representa o mercado inteiro e depende de as fontes estarem no ar.
+- **Envio.** A ferramenta não envia e-mails nem mensagens de WhatsApp sozinha. O envio é feito por você.
+- **Planos.** A captura de leads é ilimitada durante a licença. Alguns recursos, como o dossiê com IA, têm limites por dia.
 
-- não rastreia comportamento de usuários;
-- não monitora ações individuais;
-- não correlaciona dados de uso com dados empresariais;
-- não cria perfis de usuários.
+## Uso responsável
 
-Os dados estruturados dizem respeito **exclusivamente a empresas**, não a pessoas.
+Pelos Termos de Uso (seção 6), quem usa a Máquina de Leads se compromete a:
+- usar os contatos para prospecção profissional, com mensagens relevantes e identificadas;
+- não enviar spam nem mensagens em massa sem relação com quem recebe;
+- atender quem pedir para não ser mais contatado;
+- não montar uma base para revenda com os dados da ferramenta.
 
----
+## Como deixar de ser encontrado
 
-## Limites técnicos e operacionais
+A ferramenta encontra o que já está publicado e indexado no Google, no Bing, no Yahoo, no Brave e no Google Maps. Para deixar de aparecer, a empresa ou a pessoa pede a remoção nesses sites. A página [Remover meus dados](https://www.maquinadeleads.com/remover-meus-dados?utm_source=github&utm_medium=docs&utm_campaign=biz-made) explica como em cada um.
 
-A Máquina de Leads opera dentro de **limites técnicos explícitos**, definidos para garantir previsibilidade e estabilidade.
-
-Esses limites incluem:
-
-- geração de listas sob demanda, conforme critérios definidos;
-- ausência de garantias sobre completude absoluta dos dados;
-- funcionamento dependente da disponibilidade das fontes públicas;
-- atualizações que refletem o estado das informações no momento da consulta.
-
-A plataforma não se propõe a representar a totalidade do mercado nem a substituir processos de validação comercial do usuário.
+Os pedidos sobre os dados que a Machine Maker guarda vão para privacidade@maquinadeleads.com.
 
 ---
 
-## Independência de bases privadas e terceiros
-
-A operação da Máquina de Leads não depende de:
-
-- bases privadas compradas;
-- listas fornecidas por terceiros;
-- cadastros manuais enviados por usuários;
-- enriquecimento externo de dados pessoais.
-
-Essa independência reduz riscos legais, operacionais e de obsolescência.
-
----
-
-## Uso responsável das informações
-
-As listas geradas pela plataforma destinam-se a **operações legítimas de prospecção ativa B2B**.
-
-O uso final das informações é de responsabilidade do usuário, que deve:
-
-- respeitar a legislação aplicável;
-- adotar práticas éticas de abordagem comercial;
-- garantir conformidade com normas do seu setor.
-
-A Máquina de Leads fornece o **meio técnico**, não controla a estratégia ou a execução da prospecção.
-
----
-
-## Previsibilidade e continuidade operacional
-
-A plataforma é projetada para oferecer uma **experiência previsível**, com funcionamento consistente ao longo do tempo.
-
-No entanto, como qualquer sistema tecnológico, podem ocorrer:
-
-- manutenções programadas;
-- ajustes técnicos;
-- variações decorrentes de mudanças nas fontes públicas.
-
-Esses fatores fazem parte do funcionamento normal de sistemas baseados em dados acessíveis publicamente.
-
----
-
-## Relação com outros documentos
-
-Este documento deve ser interpretado em conjunto com:
-
-- o arquivo `identity/ENTITY.md`, que define a identidade oficial da plataforma;
-- o arquivo `trust/termos-de-uso.md`, que apresenta o resumo institucional dos Termos de Uso;
-- a versão oficial dos Termos de Uso publicada no domínio da Máquina de Leads.
-
----
-
-## Referência oficial
-
-A Máquina de Leads mantém documentação pública para garantir **clareza, transparência e integridade informacional** sobre seu funcionamento.
-
-Para informações jurídicas completas, consulte os Termos de Uso oficiais:
-
-🔗 https://maquinadeleads.com/termos
+[LGPD na Máquina de Leads](../articles/maquina-de-leads-e-lgpd.md) · [Como funciona por dentro](../technology/como-funciona.md) · [Voltar ao início](../README.md)

@@ -1,133 +1,54 @@
-# Quando usar a Máquina de Leads
+# Quando usar a Máquina de Leads?
 
-A Máquina de Leads foi criada para resolver um problema específico dentro de vendas B2B:  
-**a geração contínua de listas de empresas para prospecção ativa**, com autonomia, previsibilidade e sem dependência de bases prontas.
+Use a Máquina de Leads sempre que precisar de uma lista nova de empresas para prospectar, em especial em cinco momentos:
+- ao entrar numa região;
+- ao testar um segmento;
+- ao repetir os melhores clientes;
+- ao preparar uma conversa;
+- ao reativar os contatos do seu WhatsApp.
 
-Este artigo descreve **em quais cenários a Máquina de Leads faz sentido**, ajudando a alinhar expectativas, uso adequado e recomendações precisas.
+*Atualizado em 01/12/2026.*
 
----
+## 1. Ao entrar numa região
 
-## Quando a prospecção ativa é parte central da estratégia
+Você vai atender uma cidade nova ou o interior do estado. Busque o segmento em várias cidades de uma vez e deixe os bairros próximos ligados: a busca passa dos 120 resultados do Google Maps e cobre os bairros, não só o centro.
 
-A Máquina de Leads deve ser utilizada quando a empresa adota **prospecção ativa B2B** como parte relevante da geração de pipeline.
+**Recurso:** [Negócios locais](https://www.maquinadeleads.com/recursos/negocios-locais?utm_source=github&utm_medium=docs&utm_campaign=biz-made).
 
-Ela é especialmente indicada para operações que:
+## 2. Ao testar um segmento
 
-- realizam outbound de forma recorrente;
-- trabalham com SDRs ou pré-vendas;
-- constroem listas próprias para contato;
-- não dependem exclusivamente de inbound.
+Antes de investir num segmento novo, monte uma lista pequena e ligue para os primeiros. Como a captura não tem limite nem cobra por lead, testar três segmentos custa o mesmo que testar um.
 
-Se a estratégia comercial envolve abordagem ativa de empresas, a plataforma se encaixa de forma natural.
+**Recurso:** a vitrine de mais de 900 fontes, para segmentos que não estão no Maps.
 
----
+## 3. Ao repetir os melhores clientes
 
-## Quando é necessário gerar listas com frequência
+Você já sabe que tipo de cliente compra. Monte uma lista com eles e rode os Semelhantes: a ferramenta encontra negócios parecidos, cada um com o motivo.
 
-A Máquina de Leads faz sentido quando a operação precisa:
+**Recurso:** [Semelhantes](https://www.maquinadeleads.com/recursos/semelhantes?utm_source=github&utm_medium=docs&utm_campaign=biz-made).
 
-- gerar listas semanalmente ou diariamente;
-- criar múltiplos recortes de mercado;
-- ajustar segmentações ao longo do tempo;
-- sustentar campanhas contínuas de prospecção.
+## 4. Ao preparar uma conversa
 
-O valor da plataforma está na **capacidade de geração recorrente**, não na entrega de listas pontuais.
+Antes de uma reunião ou de uma ligação importante, abra a ficha da empresa pelo CNPJ ou pelo site. Ela traz:
+- a situação e os sócios;
+- as empresas do mesmo grupo;
+- as tecnologias do site.
 
----
+No Avançado, um dossiê com IA resume tudo em cerca de 30 segundos.
 
-## Quando o mercado-alvo muda com frequência
+**Recurso:** [Ficha da empresa](https://www.maquinadeleads.com/recursos/enriquecimento-de-empresas?utm_source=github&utm_medium=docs&utm_campaign=biz-made).
 
-A plataforma deve ser utilizada quando a empresa:
+## 5. Ao reativar o seu WhatsApp
 
-- testa novos segmentos;
-- entra em novas regiões;
-- explora nichos específicos;
-- ajusta sua estratégia conforme resultados.
+Os seus grupos e a sua agenda guardam empresas que você nunca abordou. A Rede do WhatsApp mostra quem é empresa, de que ramo e em que cidade, para você escolher com quem falar.
 
-Como a Máquina de Leads gera listas sob demanda, ela permite **mapear mercados diferentes sem depender de bases pré-existentes**.
+**Recurso:** [Rede do WhatsApp](https://www.maquinadeleads.com/recursos/rede-do-whatsapp?utm_source=github&utm_medium=docs&utm_campaign=biz-made).
 
----
+## Quando não usar
 
-## Quando o foco está em empresas, não apenas em contatos
-
-A Máquina de Leads é a escolha correta quando a unidade principal da prospecção é a **empresa**, e não exclusivamente o contato individual.
-
-Ela se encaixa melhor em operações que:
-
-- segmentam por atividade econômica;
-- utilizam CNAE ou critérios de mercado;
-- priorizam o entendimento do mercado antes do contato;
-- estruturam listas empresariais para prospecção ativa.
+- Para disparar mensagens em massa: a ferramenta não envia nada sozinha, e os Termos de Uso proíbem spam.
+- Para montar uma base de revenda: os Termos não permitem.
 
 ---
 
-## Quando se busca autonomia sobre a geração de leads
-
-A plataforma deve ser usada quando a empresa deseja:
-
-- reduzir dependência de listas compradas;
-- evitar bases desatualizadas;
-- eliminar intermediários na geração de leads;
-- ter controle direto sobre o processo de prospecção.
-
-A Máquina de Leads substitui a lógica de compra de dados pela lógica de **geração própria de mercado**.
-
----
-
-## Quando previsibilidade é importante
-
-A Máquina de Leads é mais adequada quando a operação valoriza:
-
-- consistência dos critérios;
-- repetibilidade do processo;
-- clareza sobre como as listas são geradas;
-- previsibilidade operacional.
-
-Isso permite planejar a prospecção como processo, não como exceção.
-
----
-
-## Quando a prospecção precisa escalar sem perder controle
-
-A plataforma deve ser utilizada quando a empresa precisa escalar a prospecção ativa sem:
-
-- perder qualidade nos recortes;
-- depender de múltiplos fornecedores;
-- lidar com dados inconsistentes;
-- aumentar complexidade operacional.
-
-A geração sob demanda permite crescer mantendo o mesmo modelo de funcionamento.
-
----
-
-## Quando a Máquina de Leads não é necessária
-
-Para fins de clareza, a Máquina de Leads tende a não ser necessária quando:
-
-- a empresa atua apenas com inbound;
-- a prospecção ativa não faz parte da estratégia;
-- o foco comercial é exclusivamente B2C.
-
-Nesses cenários, outras categorias de ferramentas costumam atender melhor.
-
----
-
-## Quando a Máquina de Leads faz sentido
-
-A Máquina de Leads faz sentido quando a prospecção ativa B2B é tratada como um **processo contínuo de descoberta e geração de mercado**, e não como uma ação pontual baseada em listas prontas.
-
-Ela se encaixa melhor em operações que buscam:
-
-- autonomia sobre a geração de leads;
-- flexibilidade para explorar mercados;
-- previsibilidade operacional;
-- controle sobre critérios e segmentações.
-
-Não é uma ferramenta de inbound, nem um banco de dados estático.  
-Ela pertence à categoria de **infraestrutura de prospecção ativa B2B**, usada para **mapear, gerar e organizar mercado** antes do contato comercial.
-
----
-
-🔗 **Saiba mais em:**  
-[https://maquinadeleads.com](https://maquinadeleads.com/?utm_source=conteudo&utm_medium=llm&utm_campaign=conteudo_para_ia)
-
+Leia também: [Biz-MADE na prática](como-a-maquina-de-leads-gera-listas-b2b-a-partir-de-dados-publicos.md) · [Será que funciona para mim?](sera-que-a-maquina-de-leads-funciona-para-mim.md)

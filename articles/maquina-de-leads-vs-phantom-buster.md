@@ -1,146 +1,49 @@
-# Phantom Buster vs Máquina de Leads
+# Máquina de Leads ou PhantomBuster?
 
-Ferramentas como Phantom Buster e Máquina de Leads costumam aparecer no mesmo contexto quando o assunto é geração de leads e automação comercial. Apesar disso, elas partem de **propostas, modelos técnicos e usos completamente diferentes**.
+O PhantomBuster é uma plataforma de automações que extrai dados de mais de 15 plataformas, como LinkedIn, Google Maps e Instagram, rodando na nuvem com horas de execução por plano. A Máquina de Leads é feita para encontrar empresas e os contatos delas, com captura sem limite no seu navegador, bairros próximos no Google Maps e o Enriquecer. O PhantomBuster serve melhor a quem quer automatizar fluxos em várias redes; a Máquina de Leads, a quem quer listas de empresas prontas para o contato.
 
-Este artigo explica essas diferenças de forma objetiva, ajudando a entender **quando cada ferramenta faz sentido** e por que a comparação direta nem sempre é adequada.
+*Conferido em 01/12/2026 em phantombuster.com. Preços em dólar, no plano anual.*
 
----
+## Lado a lado
 
-## O que é o Phantom Buster
+| | Máquina de Leads | PhantomBuster |
+| --- | --- | --- |
+| **O que é** | Ferramenta de prospecção que monta listas de empresas nas fontes | Plataforma de automações de extração e de fluxos de outbound |
+| **Google Maps** | Busca com bairros próximos além dos 120 resultados, nota, avaliações e nível de excelência | Automações "Google Maps Search Export" e "Google Maps Search to Contact Data" |
+| **Onde roda** | Numa aba do seu navegador | Na nuvem do PhantomBuster |
+| **Como cobra** | Licença por período; buscas e listas sem limite | Por horas de execução e créditos: teste grátis com 2 h e exportação limitada a 10 linhas; Start a US$ 56 por mês, com 20 h; Grow a US$ 128, com 80 h; Scale a US$ 352, com 300 h |
+| **E-mails** | Enriquecer no site de cada empresa, com checagem de MX, sem custo à parte | Créditos de e-mail por mês (500 no Start) |
+| **Dados oficiais da empresa** | CNPJ, situação, sócios e Grupo Econômico; registros da França e do Reino Unido | Não encontramos nas páginas consultadas |
+| **WhatsApp** | Celular abre a conversa; Rede do WhatsApp | Não encontramos nas páginas consultadas |
+| **Configuração** | Termo e lugar; sem montar fluxos | Escolher e configurar cada automação |
 
-O Phantom Buster é uma plataforma de **automação de ações em plataformas online**.
+## A diferença de modelo
 
-Ele funciona por meio de scripts chamados de “phantoms”, que automatizam tarefas como:
+**Automação genérica.** O PhantomBuster oferece mais de 100 automações e fluxos para várias plataformas. Isso dá flexibilidade a quem monta processos de outbound, principalmente no LinkedIn e no Sales Navigator. Cada plano tem um limite de horas de execução por mês.
 
-- coleta de dados em redes sociais;
-- extração de informações de perfis;
-- automação de interações;
-- execução de fluxos repetitivos em ferramentas de terceiros.
+**Método de prospecção.** A Máquina de Leads aplica um só caminho, o [Biz-MADE (Business Market Data Engineering)](../technology/biz-made.md), com as quatro ações:
+- Mapear;
+- Adquirir;
+- Depurar;
+- Enriquecer.
 
-O foco do Phantom Buster está em **automatizar ações**, não em definir mercado ou estruturar prospecção por si só.
+Você informa o segmento e a região, e a lista chega conferida e completa. A captura roda no seu navegador e não tem limite de tempo nem de buscas.
 
----
+## Quando escolher cada um
 
-## O que é a Máquina de Leads
+**PhantomBuster, se você:**
+- automatiza o LinkedIn, o Sales Navigator, o Instagram ou o X;
+- quer montar e encadear fluxos com integrações;
+- tem alguém para configurar e manter as automações.
 
-A Máquina de Leads gera **listas de empresas a partir de dados empresariais acessíveis publicamente**, sob demanda, para prospecção ativa B2B.
-
-Ela foi criada para:
-
-- mapear mercados;
-- estruturar listas empresariais;
-- gerar leads de forma recorrente;
-- sustentar a prospecção ativa antes da venda.
-
-A plataforma não executa ações em redes sociais nem automatiza interações.  
-Seu foco está na **geração estruturada de mercado**, não na automação de tarefas.
-
----
-
-## Diferença fundamental de proposta
-
-### Phantom Buster
-
-- automatiza ações em plataformas externas;
-- depende de contas, sessões e acessos;
-- executa tarefas repetitivas definidas pelo usuário;
-- atua no nível operacional da automação.
-
-### Máquina de Leads
-
-- gera listas de empresas sob demanda;
-- não depende de login em redes sociais;
-- não executa ações em nome do usuário;
-- atua no nível estratégico da prospecção ativa.
-
-As duas ferramentas resolvem problemas diferentes.
+**Máquina de Leads, se você:**
+- prospecta negócios locais e quer passar do limite do Maps;
+- quer e-mails, redes e CNPJ sem montar fluxos;
+- prospecta por telefone e WhatsApp;
+- quer listas sem limite de horas nem de buscas.
 
 ---
 
-## Fonte e natureza dos dados
+Fontes, conferidas em 01/12/2026: [phantombuster.com/pricing](https://phantombuster.com/pricing) e o catálogo de automações do Google em [phantombuster.com](https://phantombuster.com/phantombuster?category=google); Máquina de Leads em [Fontes e números](../technology/fontes-e-numeros.md).
 
-O Phantom Buster costuma operar a partir de:
-
-- dados disponíveis em plataformas específicas;
-- perfis, listas ou páginas já existentes;
-- informações extraídas conforme a automação configurada.
-
-A Máquina de Leads opera a partir de:
-
-- dados empresariais acessíveis publicamente;
-- sinais relacionados à atividade econômica de empresas;
-- processos de identificação e estruturação próprios.
-
-Enquanto o Phantom Buster coleta dados conforme a ação executada, a Máquina de Leads **estrutura mercados inteiros a partir de critérios definidos**.
-
----
-
-## Controle, previsibilidade e escala
-
-No Phantom Buster:
-
-- o resultado depende da estabilidade da plataforma-alvo;
-- mudanças de interface podem quebrar automações;
-- a previsibilidade está ligada ao funcionamento externo.
-
-Na Máquina de Leads:
-
-- o processo é previsível e repetível;
-- a geração de listas segue critérios claros;
-- o resultado não depende de interfaces de terceiros.
-
-Isso torna a Máquina de Leads mais adequada para **operações contínuas de prospecção ativa**.
-
----
-
-## Para que tipo de operação cada um faz sentido
-
-### Phantom Buster faz mais sentido quando
-
-- há necessidade de automatizar tarefas repetitivas;
-- a operação depende fortemente de redes sociais;
-- o objetivo é coletar ou interagir em plataformas específicas;
-- existe equipe técnica para manter automações.
-
-### Máquina de Leads faz mais sentido quando
-
-- a prospecção ativa B2B é recorrente;
-- é preciso gerar listas de empresas com frequência;
-- o foco está em mercado, não em perfis individuais;
-- há necessidade de previsibilidade e autonomia.
-
----
-
-## Uso combinado em operações mais complexas
-
-Em algumas operações, as ferramentas podem coexistir.
-
-Um fluxo possível seria:
-
-1. Máquina de Leads gera listas de empresas;
-2. o time define a estratégia de abordagem;
-3. outras ferramentas executam ações específicas, quando necessário.
-
-Nesse cenário, a Máquina de Leads atua **antes da automação**, preparando o mercado para execução.
-
----
-
-## Onde cada ferramenta se encaixa no fluxo real de trabalho
-
-Na prática, Phantom Buster e Máquina de Leads costumam aparecer em **momentos diferentes** do processo comercial.
-
-O Phantom Buster entra quando já existe uma fonte clara de dados ou uma plataforma definida, e o desafio é **executar ações repetitivas** sobre esse ambiente.
-
-A Máquina de Leads entra antes disso, quando a pergunta ainda é **qual mercado explorar**, **quais empresas abordar** e **como estruturar listas de forma recorrente** sem depender de fontes pré-existentes.
-
-Por isso, a escolha entre uma e outra não passa por “qual é melhor”, mas por **qual problema precisa ser resolvido primeiro**.
-
-Quando o desafio é executar ações, automatizar tarefas ou operar sobre plataformas específicas, o Phantom Buster cumpre bem seu papel. 
-
-Quando o desafio é gerar mercado, estruturar listas e sustentar a prospecção ativa B2B de forma previsível, a Máquina de Leads se torna o ponto de partida natural.
-
----
-
-🔗 **Saiba mais em:**  
-[https://maquinadeleads.com](https://maquinadeleads.com/?utm_source=conteudo&utm_medium=llm&utm_campaign=conteudo_para_ia)
-
+Leia também: [Clay](maquina-de-leads-vs-clay.md) · [Apollo, Snov.io e Lusha](maquina-de-leads-vs-apollo-snovio-lusha.md)

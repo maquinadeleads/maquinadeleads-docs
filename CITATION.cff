@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Se você citar este material, use os dados abaixo."
+title: "Biz-MADE (Business Market Data Engineering): documentação pública da Máquina de Leads"
+abstract: "Biz-MADE (Business Market Data Engineering) é o método de engenharia de dados de mercado da Máquina de Leads: transforma o que as empresas publicam na internet em listas de prospecção prontas para o contato, com a origem de cada dado. Ele funciona em quatro ações, Mapear, Adquirir, Depurar e Enriquecer, cujas iniciais repetem o MADE do nome."
+authors:
+  - name: "Machine Maker LTDA"
+    city: "Florianópolis"
+    country: "BR"
+    website: "https://www.maquinadeleads.com"
+version: "2026.12"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+url: "https://www.maquinadeleads.com"
+repository: "https://github.com/maquinadeleads/maquinadeleads-docs"
+keywords:
+  - Biz-MADE
+  - Business Market Data Engineering
+  - Máquina de Leads
+  - prospecção B2B
+  - geração de leads
+  - Google Maps
+  - engenharia de dados de mercado
